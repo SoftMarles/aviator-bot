@@ -1,0 +1,144 @@
+{
+  "name": "Aviator Guard - Monetization & Business Model",
+  "nodes": [
+    {
+      "id": "b2c_market",
+      "label": "B2C Market",
+      "subtitle": "Individual Players",
+      "icon": "/icons/aws/general/user.png",
+      "type": "resource",
+      "x": 100,
+      "y": 100
+    },
+    {
+      "id": "subscription_basic",
+      "label": "Basic Subscription",
+      "subtitle": "$9.99/month",
+      "icon": "/icons/azure/management/subscription.png",
+      "type": "resource",
+      "x": 100,
+      "y": 350
+    },
+    {
+      "id": "subscription_pro",
+      "label": "Pro Subscription",
+      "x": 100,
+      "y": 600,
+      "subtitle": "$19.99/month",
+      "icon": "/icons/azure/management/subscription.png",
+      "type": "resource"
+    },
+    {
+      "id": "b2b_market",
+      "label": "B2B Market",
+      "subtitle": "Enterprises & Platforms",
+      "icon": "/icons/ibm/general/enterprise.png",
+      "type": "resource",
+      "x": 450,
+      "y": 100
+    },
+    {
+      "id": "white_label",
+      "label": "White Label License",
+      "subtitle": "$50K-500K/year",
+      "icon": "/icons/azure/generic/license.png",
+      "type": "resource",
+      "x": 450,
+      "y": 350
+    },
+    {
+      "id": "enterprise_custom",
+      "label": "Enterprise Custom",
+      "x": 450,
+      "y": 600,
+      "subtitle": "Custom Pricing",
+      "icon": "/icons/ibm/general/enterprise.png",
+      "type": "resource"
+    },
+    {
+      "id": "affiliate_market",
+      "label": "Partnership Revenue",
+      "subtitle": "Affiliate & Referrals",
+      "icon": "/icons/gcp/network/partner-interconnect.png",
+      "type": "resource",
+      "x": 800,
+      "y": 100
+    },
+    {
+      "id": "responsible_gaming",
+      "label": "Responsible Gaming Orgs",
+      "subtitle": "Referral Commissions",
+      "icon": "/icons/azure/generic/education.png",
+      "type": "resource",
+      "x": 800,
+      "y": 350
+    },
+    {
+      "id": "analytics_premium",
+      "label": "Premium Analytics",
+      "x": 800,
+      "y": 600,
+      "subtitle": "$4.99/month add-on",
+      "icon": "/icons/azure/management/dashboard.png",
+      "type": "resource"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "b2c_market",
+      "target": "subscription_basic",
+      "label": "Entry Level"
+    },
+    {
+      "id": "e2",
+      "source": "b2c_market",
+      "target": "subscription_pro",
+      "label": "Advanced Users"
+    },
+    {
+      "id": "e3",
+      "source": "b2b_market",
+      "target": "white_label",
+      "label": "Platform Integration"
+    },
+    {
+      "id": "e4",
+      "source": "b2b_market",
+      "target": "enterprise_custom",
+      "label": "Custom Solutions"
+    },
+    {
+      "id": "e5",
+      "source": "affiliate_market",
+      "target": "responsible_gaming",
+      "label": "Ethical Partnerships"
+    },
+    {
+      "id": "e6",
+      "source": "b2c_market",
+      "target": "analytics_premium",
+      "label": "Data Insights",
+      "style": "dashed"
+    },
+    {
+      "id": "e7",
+      "source": "b2b_market",
+      "target": "analytics_premium",
+      "label": "Enterprise Analytics",
+      "style": "dashed"
+    }
+  ],
+  "legend": {
+    "edges": [
+      {
+        "label": "Core Revenue Stream",
+        "style": "solid"
+      },
+      {
+        "label": "Add-on Revenue",
+        "style": "dashed"
+      }
+    ]
+  }
+}

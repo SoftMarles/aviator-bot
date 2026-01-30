@@ -1,0 +1,129 @@
+{
+  "name": "Aviator Guard - UI Flow & Interaction Patterns",
+  "nodes": [
+    {
+      "id": "setup_screen",
+      "label": "Setup Screen",
+      "subtitle": "Pre-Session Configuration",
+      "icon": "/icons/azure/generic/configuration.png",
+      "type": "resource",
+      "x": 100,
+      "y": 100
+    },
+    {
+      "id": "main_overlay",
+      "label": "Main Overlay",
+      "subtitle": "Always-Visible HUD",
+      "icon": "/icons/generic/os/windows.png",
+      "type": "resource",
+      "x": 400,
+      "y": 100
+    },
+    {
+      "id": "warning_popup",
+      "label": "Warning Alert",
+      "subtitle": "Yellow - Dismissible",
+      "icon": "/icons/azure/generic/warning.png",
+      "type": "resource",
+      "x": 700,
+      "y": 50
+    },
+    {
+      "id": "tilt_alert",
+      "label": "Tilt Alert",
+      "x": 700,
+      "y": 350,
+      "subtitle": "Orange - Sticky",
+      "icon": "/icons/azure/management/alert.png",
+      "type": "resource"
+    },
+    {
+      "id": "lock_screen",
+      "label": "Lock Screen",
+      "subtitle": "Red - Fullscreen Modal",
+      "icon": "/icons/aws/general/user.png",
+      "type": "resource",
+      "x": 400,
+      "y": 350
+    },
+    {
+      "id": "analytics_view",
+      "label": "Session Analytics",
+      "subtitle": "Post-Session Review",
+      "icon": "/icons/azure/management/dashboard.png",
+      "type": "resource",
+      "x": 100,
+      "y": 350
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "setup_screen",
+      "target": "main_overlay",
+      "label": "Start Session"
+    },
+    {
+      "id": "e2",
+      "source": "main_overlay",
+      "target": "warning_popup",
+      "label": "Rule Violation",
+      "color": "yellow",
+      "style": "dashed"
+    },
+    {
+      "id": "e3",
+      "source": "main_overlay",
+      "target": "tilt_alert",
+      "label": "Tilt Detected",
+      "color": "yellow"
+    },
+    {
+      "id": "e4",
+      "source": "main_overlay",
+      "target": "lock_screen",
+      "label": "Hard Rule Trigger",
+      "color": "red"
+    },
+    {
+      "id": "e5",
+      "source": "tilt_alert",
+      "target": "lock_screen",
+      "label": "Ignored Warnings",
+      "color": "red"
+    },
+    {
+      "id": "e6",
+      "source": "lock_screen",
+      "target": "main_overlay",
+      "label": "Timer Expires",
+      "style": "dotted"
+    },
+    {
+      "id": "e7",
+      "source": "main_overlay",
+      "target": "analytics_view",
+      "label": "End Session"
+    }
+  ],
+  "legend": {
+    "edges": [
+      {
+        "label": "User Action",
+        "style": "solid"
+      },
+      {
+        "label": "System Warning",
+        "color": "yellow"
+      },
+      {
+        "label": "System Lock",
+        "color": "red"
+      },
+      {
+        "label": "Auto-Recovery",
+        "style": "dotted"
+      }
+    ]
+  }
+}
