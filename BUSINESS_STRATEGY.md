@@ -37,33 +37,45 @@ Aviator Guard represents a unique opportunity to monetize ethical behavioral pro
 
 ### 🎯 **Primary Revenue Streams**
 
-#### 1. B2C Subscription Model
+#### 1. B2C Subscription Model (Kenya-Focused Pricing)
 
-**BASIC PLAN - $9.99/month**
-- Core protection features (stop-loss, loss streak, session time)
-- Basic tilt detection
-- Standard overlay UI
+**FREE TIER - 0 KSH/month**
+- For players spending below 100,000 KSH total
+- Basic stop-loss protection (5% only)
+- Simple loss streak detection (2 losses)
+- Session time limit (30 minutes)
+- Basic overlay UI
+- Community support only
+- **Automatic upgrade required when spending hits 100K KSH**
+
+**BASIC PLAN - 500 KSH/month (~$3.50)**
+- All Free tier features with full customization
+- Enhanced protection (up to 15% stop-loss)
+- Advanced tilt detection
+- Extended session limits (60 minutes)
+- Standard analytics dashboard
 - Email support
 - 7-day free trial
 
-**PRO PLAN - $19.99/month**
+**PRO PLAN - 1,200 KSH/month (~$8.50)**
 - All Basic features
-- Advanced tilt analysis with AI insights
-- Premium analytics dashboard
+- AI-powered behavioral insights
+- Premium analytics with trends
 - Custom alert sounds and themes
 - Session goal tracking and streaks
-- Priority support
+- Mobile app synchronization
+- Priority WhatsApp support
 - 14-day free trial
 
-**Target Metrics:**
-- Month 1: 500 Basic, 100 Pro subscribers
-- Month 6: 2,500 Basic, 750 Pro subscribers
-- Month 12: 8,000 Basic, 2,500 Pro subscribers
-- **Annual Recurring Revenue (ARR)**: $1.5M by Year 1
+**Target Metrics (Kenya Market):**
+- Month 1: 2,000 Free, 300 Basic, 50 Pro users
+- Month 6: 8,000 Free, 1,500 Basic, 400 Pro users
+- Month 12: 20,000 Free, 4,000 Basic, 1,200 Pro users
+- **Annual Recurring Revenue (ARR)**: 82M KSH (~$580K USD) by Year 1
 
-#### 2. B2B White Label Licensing
+#### 2. B2B White Label Licensing (East Africa Focus)
 
-**PLATFORM INTEGRATION - $50K-500K/year**
+**PLATFORM INTEGRATION - 7M-70M KSH/year (~$50K-500K USD)**
 - White-labeled overlay for casino integration
 - Custom branding and theming
 - API integration support
@@ -72,68 +84,75 @@ Aviator Guard represents a unique opportunity to monetize ethical behavioral pro
 - Revenue sharing: 70% client, 30% us
 
 **Target Clients:**
-- Licensed online casinos (Tier 1: $500K, Tier 2: $150K, Tier 3: $50K)
-- Gaming platforms and aggregators
-- Responsible gaming compliance providers
+- **East African betting platforms** (SportPesa, Betway Kenya, etc.)
+- **Local gaming operators** (Tier 1: 70M KSH, Tier 2: 21M KSH, Tier 3: 7M KSH)
+- **Regional responsible gaming providers**
+- **Mobile money integrated platforms**
 
 **Revenue Potential:**
-- Year 1: 5 clients = $1.25M
-- Year 2: 15 clients = $4.5M
-- Year 3: 30 clients = $9M+
+- Year 1: 3 Kenya clients + 2 regional = 175M KSH (~$1.25M)
+- Year 2: 8 East Africa clients = 630M KSH (~$4.5M)
+- Year 3: 15 regional clients = 1.26B KSH (~$9M+)
 
 #### 3. Enterprise Custom Solutions
 
-**CUSTOM B2B - $100K-2M/project**
+**CUSTOM B2B - 14M-280M KSH/project (~$100K-2M USD)**
 - Bespoke implementations for large operators
 - Integration with existing player protection systems
+- M-Pesa and mobile money integration
 - Advanced analytics and reporting
-- Regulatory compliance modules
-- Multi-language and multi-jurisdiction support
+- Regulatory compliance modules (Kenya Betting Control Board)
+- Multi-language support (Swahili, English, local languages)
 
 ### 💡 **Secondary Revenue Streams**
 
-#### 4. Premium Analytics Add-On ($4.99/month)
+#### 4. Premium Analytics Add-On (300 KSH/month ~$2.10)
 - Advanced session analytics
 - Trend analysis and insights
 - Behavioral pattern recognition
 - Performance benchmarking
 - Export capabilities
+- SMS/WhatsApp alerts
 
-#### 5. Responsible Gaming Partnerships
-- Referral commissions from verified partners
-- Educational content licensing
-- Certification program partnerships
-- **Revenue**: $10-50 per qualified referral
+#### 5. Kenya-Focused Partnerships
+- Referral commissions from verified Kenyan betting platforms
+- Educational content licensing to local organizations
+- Partnership with Kenya Betting Control Board
+- **Revenue**: 1,400-7,000 KSH (~$10-50) per qualified referral
 
-#### 6. Freemium Mobile Companion ($2.99/month premium)
-- Basic mobile app with session summaries
+#### 6. Mobile-First Companion App (200 KSH/month ~$1.40 premium)
+- Basic mobile app with session summaries (FREE for Free tier users)
 - Premium: Real-time notifications and insights
+- M-Pesa spending tracking integration
 - Cross-platform synchronization
 
 ## Go-to-Market Strategy
 
-### Phase 1: B2C Launch (Months 1-6)
-**"Prove the Concept"**
+### Phase 1: Kenya B2C Launch (Months 1-6)
+**"Prove the Concept Locally"**
 
-1. **Beta Launch**
-   - 100 beta testers from gaming communities
-   - Reddit, Discord, streaming platform outreach
-   - Gather feedback and testimonials
+1. **Kenya Beta Launch**
+   - 500 beta testers from Kenyan gaming communities
+   - WhatsApp groups, Telegram channels for Kenyan bettors
+   - University campus outreach (tech students)
+   - Gather feedback and local testimonials
 
-2. **Product Hunt Launch**
-   - Position as "responsible gaming innovation"
-   - Target tech-savvy early adopters
-   - Aim for top 5 product of the day
+2. **Local Platform Launch**
+   - Partner with Kenyan tech blogs (TechCabal, Disrupt Africa)
+   - Target young professionals in Nairobi, Mombasa
+   - Focus on mobile-first approach (90% mobile usage in Kenya)
 
-3. **Content Marketing**
-   - Blog: "The Psychology of Crash Games"
-   - YouTube: "How Tilt Affects Your Bankroll"
-   - Podcast appearances on responsible gaming shows
+3. **Localized Content Marketing**
+   - Blog: "How Kenyan Youth Can Bet Responsibly"
+   - YouTube: "Protecting Your M-Pesa from Gambling Losses"
+   - Interviews on local radio stations (Capital FM, Kiss FM)
+   - Content in Swahili and local languages
 
-4. **Community Building**
-   - Discord server for users
-   - Reddit community engagement
-   - Streamer partnerships (ethical focus)
+4. **Community Building (Kenya-Focused)**
+   - WhatsApp community groups
+   - Telegram channels for users
+   - Partnership with local gaming/tech influencers
+   - University campus ambassadors
 
 ### Phase 2: B2B Validation (Months 4-12)
 **"Scale with Platforms"**
@@ -175,10 +194,11 @@ Aviator Guard represents a unique opportunity to monetize ethical behavioral pro
 
 **Key Messages by Audience:**
 
-**B2C Players:**
-- "Play smarter, not harder"
-- "Protect yourself from tilt and bad decisions"
-- "Your personal gambling coach"
+**B2C Players (Kenya-Focused):**
+- "Linda pesa yako - Play smarter, not harder" (Protect your money)
+- "Zuia hasira na maamuzi mabaya" (Prevent anger and bad decisions)
+- "Kocha wako wa kibinafsi wa kubeti" (Your personal betting coach)
+- "Hifadhi M-Pesa yako" (Protect your M-Pesa)
 
 **B2B Operators:**
 - "Demonstrate responsible gaming leadership"
@@ -292,16 +312,17 @@ Aviator Guard represents a unique opportunity to monetize ethical behavioral pro
 
 ## Financial Projections
 
-### Year 1 Revenue Breakdown
-- **B2C Subscriptions**: $1.5M (10,500 subscribers × average $142 ARR)
-- **B2B Licenses**: $1.25M (5 clients × $250K average)
-- **Analytics Add-ons**: $200K (3,500 subscribers × $60 ARR)
-- **Partnerships**: $50K (500 referrals × $100 average)
-- **Total Year 1 Revenue**: $3M
+### Year 1 Revenue Breakdown (Kenya Market Focus)
+- **B2C Subscriptions**: 82M KSH (5,200 paid subscribers × average 15,750 KSH ARR)
+- **Free Tier Users**: 20,000 users (conversion funnel for paid tiers)
+- **B2B Licenses**: 175M KSH (5 East African clients × average 35M KSH)
+- **Analytics Add-ons**: 21M KSH (5,800 subscribers × average 3,600 KSH ARR)
+- **Partnerships**: 7M KSH (500 referrals × average 14,000 KSH)
+- **Total Year 1 Revenue**: 285M KSH (~$2M USD)
 
-### Year 2-3 Projections
-- **Year 2**: $8M revenue (2.5x growth)
-- **Year 3**: $20M revenue (2.5x growth)
+### Year 2-3 Projections (Regional Expansion)
+- **Year 2**: 700M KSH (~$5M USD) - Tanzania, Uganda expansion
+- **Year 3**: 1.75B KSH (~$12.5M USD) - Full East Africa coverage
 
 ### Key Metrics to Track
 - **Customer Acquisition Cost (CAC)**

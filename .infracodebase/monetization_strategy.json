@@ -13,20 +13,20 @@
     {
       "id": "subscription_basic",
       "label": "Basic Subscription",
-      "subtitle": "$9.99/month",
+      "subtitle": "500 KSH/month",
       "icon": "/icons/azure/management/subscription.png",
       "type": "resource",
       "x": 100,
-      "y": 350
+      "y": 550
     },
     {
       "id": "subscription_pro",
       "label": "Pro Subscription",
-      "x": 100,
-      "y": 600,
-      "subtitle": "$19.99/month",
+      "subtitle": "1,200 KSH/month",
       "icon": "/icons/azure/management/subscription.png",
-      "type": "resource"
+      "type": "resource",
+      "x": 100,
+      "y": 800
     },
     {
       "id": "b2b_market",
@@ -40,7 +40,7 @@
     {
       "id": "white_label",
       "label": "White Label License",
-      "subtitle": "$50K-500K/year",
+      "subtitle": "7M-70M KSH/year",
       "icon": "/icons/azure/generic/license.png",
       "type": "resource",
       "x": 450,
@@ -49,11 +49,11 @@
     {
       "id": "enterprise_custom",
       "label": "Enterprise Custom",
-      "x": 450,
-      "y": 600,
-      "subtitle": "Custom Pricing",
+      "subtitle": "14M-280M KSH/project",
       "icon": "/icons/ibm/general/enterprise.png",
-      "type": "resource"
+      "type": "resource",
+      "x": 450,
+      "y": 600
     },
     {
       "id": "affiliate_market",
@@ -76,10 +76,19 @@
     {
       "id": "analytics_premium",
       "label": "Premium Analytics",
-      "x": 800,
-      "y": 600,
-      "subtitle": "$4.99/month add-on",
+      "subtitle": "300 KSH/month add-on",
       "icon": "/icons/azure/management/dashboard.png",
+      "type": "resource",
+      "x": 800,
+      "y": 600
+    },
+    {
+      "id": "free_tier",
+      "label": "Free Tier",
+      "x": 100,
+      "y": 350,
+      "subtitle": "0 KSH - Under 100K spend",
+      "icon": "/icons/aws/general/user.png",
       "type": "resource"
     }
   ],
@@ -127,6 +136,12 @@
       "target": "analytics_premium",
       "label": "Enterprise Analytics",
       "style": "dashed"
+    },
+    {
+      "id": "e8",
+      "source": "b2c_market",
+      "target": "free_tier",
+      "label": "Entry Level"
     }
   ],
   "legend": {
